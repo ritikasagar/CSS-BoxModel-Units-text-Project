@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+  
+}
+.tom{
+    padding-left: 25vw;
+    padding-right: 25vw;
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+}
+img{
+    width: 30vw;
+}
+button{
+    padding: 4vw;
+    width: 30vw;
+    height: 5vh;
+    font-size: 2vw;
+    font-weight: bolder;
+    font-style: italic;
+    
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+button:hover{
+     background: linear-gradient(90deg, rgb(71, 184, 137) 0%, rgb(185, 217, 87) 50%, rgb(65, 181, 210) 100%);
+     text-decoration: underline;
+    text-decoration-style: wavy;
+}
